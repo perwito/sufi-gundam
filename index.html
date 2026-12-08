@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sacred Mecha School — Sufi Gundam IG Reels Series (9:16)</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="studio-shell">
+      <div class="viewport-frame">
+        <canvas id="stage-canvas" width="1080" height="1920"></canvas>
+        <div id="progress-track"><div id="progress-bar"></div></div>
+        <div id="series-badge">SUFI GUNDAM • EP 01</div>
+        <div id="caption-overlay"></div>
+        <div id="narration-subtitle"></div>
+      </div>
+
+      <aside class="controls-panel">
+        <div>
+          <h1>Sufi Gundam IG Series</h1>
+          <p class="subtitle" id="episode-meta">IG Reels • 1080×1920 (9:16) • 24 fps • 60s</p>
+        </div>
+
+        <div>
+          <div class="section-label">IG Series Episode (7× 1-Min)</div>
+          <select id="episode-select" style="width: 100%"></select>
+        </div>
+
+        <div id="shot-badge" class="badge">EP1-01-HOOK • S1</div>
+
+        <div>
+          <div class="section-label">Timeline Scrub</div>
+          <input id="timeline-scrubber" type="range" min="0" max="60" step="0.0416667" value="0" />
+          <div id="time-readout" class="readout">0.00s / 60.00s (F0)</div>
+        </div>
+
+        <div class="row">
+          <button id="btn-play" class="primary" style="flex: 1">Pause</button>
+          <button id="btn-narration" class="primary">Voice: ON</button>
+          <button id="btn-mute">Audio: ON</button>
+        </div>
+
+        <div>
+          <div class="section-label">Voice &amp; Narration</div>
+          <div class="row" style="margin-bottom: 5px">
+            <select id="voice-style" style="flex: 1"></select>
+            <button id="btn-test-voice">Test</button>
+          </div>
+          <select id="voice-select" style="width: 100%"></select>
+          <div id="voice-status" class="voice-status">Voice: Initializing...</div>
+        </div>
+
+        <div>
+          <div class="section-label">Jump to Story Beat / B-Roll</div>
+          <div id="shot-jump-row" class="shot-grid"></div>
+        </div>
+
+        <div>
+          <div class="section-label">Environment / B-Roll Override</div>
+          <select id="scene-select" style="width: 100%">
+            <option value="AUTO">Auto (Follow Episode Script)</option>
+            <option value="S1">S1: Sunlit Sandstone Courtyard</option>
+            <option value="S2">S2: Sacred Mountain / Desert Ridge</option>
+            <option value="S3">S3: Cosmic Calligraphy Cutaway</option>
+            <option value="S4">S4: Dusk Skyscraper / Minaret Overlook</option>
+            <option value="B1_TECTONICS">B-Roll: Tectonic Plates & Magma</option>
+            <option value="B2_OPTICS">B-Roll: Rayleigh Sunset Optics</option>
+            <option value="B3_ORBIT">B-Roll: Spacetime Gravity & Orbit</option>
+            <option value="B_HEART_LIGHT">B-Roll: Cahaya Hati Ikhlas</option>
+            <option value="B_SHIELD_TAUHID">B-Roll: Perisai Kalimah Tauhid</option>
+            <option value="B_BALANCE_WINGS">B-Roll: Neraca Takut & Harap</option>
+            <option value="B_IMAN_BATTERY">B-Roll: Cas Semula Bateri Iman</option>
+          </select>
+        </div>
+
+        <div>
+          <div class="section-label">IG Export & Post Packaging (1080×1920 @ 24fps)</div>
+          <div class="row">
+            <button id="btn-export" class="primary" style="flex: 1">Export Episode (.webm)</button>
+            <button id="btn-copy-ig">Copy IG Post</button>
+          </div>
+          <p id="export-status" class="subtitle" style="margin-top: 6px"></p>
+        </div>
+      </aside>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
